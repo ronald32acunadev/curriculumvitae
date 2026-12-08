@@ -60,4 +60,4 @@ Consequence: a content change is an edit to `cvData.ts` in **both** `es` and `en
 
 - `AGENTS.md`, `.agents/`, `.claude/commands/`, `.opencode/`, `skills/`, and `opencode.json` are agent tooling configuration, not application code. `scripts/ask_local_llm.py` is the CLI fallback for prompting the local LLMs when the MCP tool times out (see AGENTS.md).
 - The "Project Context" section of AGENTS.md still describes this repo as a reusable setup template; the application described above is what actually lives here.
-- Feature backlogs required by AGENTS.md go in `docs/userstories/<feature-name>/README.md` (the `docs/` directory does not exist yet).
+- Feature backlogs required by AGENTS.md go in `docs/userstories/<feature-name>/README.md`; check there for an existing backlog before starting a feature.
